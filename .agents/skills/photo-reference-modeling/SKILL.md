@@ -5,11 +5,11 @@ description: Refine a real building, shrine, gate, monument, or site feature in 
 
 # Model architectural detail from photos
 
-1. Identify the exact place and part the user wants refined. Check aliases, spelling variants, and nearby lookalikes. Inspect the existing model's footprint, orientation, camera presets, and structural elements before changing its details.
-2. Start with relevant user photos and firsthand corrections. Search for official site photos, dated event coverage, or other attributable imagery for missing angles. Find a front or three-quarter view and a side, rear, aerial, or interior view when the requested geometry needs depth. Check landmarks, orientation, and dates so different buildings or construction phases stay distinct.
-3. Make a short inventory of what the references support. Use aerial or mapped outlines for footprint and orientation. Use ground photos for window proportions, wall and roof treatment, openings, and details visible at eye level. Use interior images for layout and circulation. Check proportions against repeated elements such as doorways, bays, or steps. Estimate dimensions only as far as the evidence supports, and record the estimate.
-4. Build the silhouette, roofline, symmetry, and entrances first. Then add the recognizable details at the scale they will be seen. Reuse the project's geometry and materials. Keep entrances, stairs, and circulation usable. Leave hidden or conflicting features simplified, and attribute reference photos and any user-supplied assumptions separately. Use photos as reference unless a requested asset reuse is licensed or authorized.
-5. Compare the revised model from the reference angles and from the normal visitor view. Check front and side alignment, door and stair clearance, and any interior or cutaway mode affected by the edit. Inspect the resulting preview when available. Report the details verified from references and any remaining estimates.
+1. Identify the exact place, checking aliases, spellings and nearby lookalikes, and the dates of photos, so different buildings or construction phases stay distinct.
+2. Start from the user's photos and corrections, then search for official or attributable photos of the missing angles: a front or three-quarter view plus a side, rear, aerial or interior one.
+3. Take the footprint and orientation from aerial or mapped outlines, and proportions from ground photos, measured against repeated elements such as doorways, bays or steps.
+4. Build the silhouette, roofline, symmetry and entrances first, then the details visible at the scale they will be seen. Leave hidden or conflicting features simplified. Photos are reference only, unless reuse of the asset is licensed.
+5. Compare the model from the reference angles and from the visitor's view, including door and stair clearance and any cutaway mode. Report what the references support and what is an estimate.
 
 ## Isha Tour
 
